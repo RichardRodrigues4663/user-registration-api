@@ -1,10 +1,11 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Cadastro from './components/cadastro';
 
 function App() {
 
   return (
     <div>
-      <h1>heloooo</h1>
+      <Cadastro />
     </div>
   )
 }
