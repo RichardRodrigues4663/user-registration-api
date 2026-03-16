@@ -34,7 +34,7 @@ const conexao = await mysql.createConnection({
   database: 'usuarios',
   password: "123456"
 });
-console.log("conexão realizada com sucesso")
+console.log("conexão com banco realizada com sucesso")
 
 
 // rotas
@@ -69,5 +69,5 @@ app.post('/cadastrar', async (req, res) => {
 })
 
 
-app.listen(3000)
 // definindo porta
+app.listen(3000)
